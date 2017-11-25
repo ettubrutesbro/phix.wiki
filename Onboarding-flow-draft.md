@@ -7,6 +7,10 @@
 
 [[/IMG_20171107_162616.jpg]]
 
+![[/IMG_20171107_162616.jpg]
+![][[/IMG_20171107_162616.jpg]]
+
+
 ![](https://photos.app.goo.gl/FDNovVg8eIrXIC8x1)
 ![](https://photos.app.goo.gl/wQmHaMbwkxkP2QPu2)
 ![](https://photos.app.goo.gl/JfNSwJ37EgsAagD62)
