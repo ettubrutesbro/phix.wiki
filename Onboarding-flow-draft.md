@@ -10,9 +10,17 @@ google integrator should be convenient - facebook probably isn't trustworthy eno
 
 <img src = "https://github.com/ettubrutesbro/phix/blob/master/IMG_20171107_181438.jpg" width = "300"/>
 <img src = "https://github.com/ettubrutesbro/phix/blob/master/IMG_20171107_181446.jpg" width = "300"/>
+
+### list picking what accounts i want to link
+items have a little context / image, are indented when selected, bottom button allows users to continue to setup
+
 <img src = "https://github.com/ettubrutesbro/phix/blob/master/IMG_20171107_181459.jpg" width = "300"/>
 <img src = "https://github.com/ettubrutesbro/phix/blob/master/IMG_20171107_181519.jpg" width = "300"/>
 <img src = "https://github.com/ettubrutesbro/phix/blob/master/IMG_20171107_181534.jpg" width = "300"/>
+
+### searching for providers / offices / etc.
+they have an A-Z list but we hope users will type and use the search matches. on scroll they get the option to go back to the list but i need to figure how that'll work/look with long lists (they shouldn't have to scroll all the way to the bottom) and potentially how we can use location services to make the list smarter while asking for permissions at the right time. 
+
 <img src = "https://github.com/ettubrutesbro/phix/blob/master/IMG_20171107_181543.jpg" width = "300"/>
 <img src = "https://github.com/ettubrutesbro/phix/blob/master/IMG_20171107_181552.jpg" width = "300"/>
 <img src = "https://github.com/ettubrutesbro/phix/blob/master/IMG_20171107_181558.jpg" width = "300"/>
