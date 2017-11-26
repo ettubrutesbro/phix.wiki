@@ -24,6 +24,10 @@ they have an A-Z list but we hope users will type and use the search matches. on
 <img src = "https://github.com/ettubrutesbro/phix/blob/master/IMG_20171107_181543.jpg" width = "300"/>
 <img src = "https://github.com/ettubrutesbro/phix/blob/master/IMG_20171107_181552.jpg" width = "300"/>
 <img src = "https://github.com/ettubrutesbro/phix/blob/master/IMG_20171107_181558.jpg" width = "300"/>
+
+### found provider / office / etc. : login and linking data
+hopefully we can pull at least a logo image per provider in an automated way - it'll help users feel confident they've actually selected their provider / etc. from a sea of other businesses. while syncing a small animation plays using that logo image + PHIX, and when finished prompts you to continue with the X other accounts you want to setup (i need to add something that lets you decide not to do the rest, or to add more things in) 
+
 <img src = "https://github.com/ettubrutesbro/phix/blob/master/IMG_20171107_181611.jpg" width = "300"/>
 <img src = "https://github.com/ettubrutesbro/phix/blob/master/IMG_20171107_181619.jpg" width = "300"/>
 <img src = "https://github.com/ettubrutesbro/phix/blob/master/IMG_20171107_181627.jpg" width = "300"/>
